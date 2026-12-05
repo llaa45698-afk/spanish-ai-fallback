@@ -1,0 +1,9 @@
+{
+  "name": "spanish-ai-fallback",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OpenRouter fallback proxy for the Spanish learning site",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
